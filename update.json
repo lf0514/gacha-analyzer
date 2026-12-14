@@ -1,6 +1,6 @@
 {
-  "version": "1.3.2",
-  "url": "https://aka.doubaocdn.com/s/gG30XFJXE5",
+  "version": "1.4.0",
+  "url": "https://aka.doubaocdn.com/s/G7UYfKx4RD",
   "sha256": "7cf2ed5bda3704020303b30e71d7d54bae95f48f8459c73740b050f97adc72a2",
-  "note": "stoken 交换 + 更新检测修正"
+  "note": "改用米游社网页登录取 stoken"
 }
