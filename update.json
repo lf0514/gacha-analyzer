@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "url": "https://aka.doubaocdn.com/s/gG30XFJXE5",
-  "sha256": "7cf2ed5bda3704020303b30e71d7d54bae95f48f8459c73740b050f97adc72a2",
-  "note": "改用米游社网页登录取 stoken"
+  "version": "1.5.0",
+  "url": "https://aka.doubaocdn.com/s/kjX9sVaUaL",
+  "sha256": "84943251ca11f5296f4c2596ba12a8c02538091cffebbc1ed08edc1c658c380a",
+  "note": "在米游社页面内直接换凭证"
 }
