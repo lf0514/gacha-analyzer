@@ -1,6 +1,8 @@
 {
-  "version": "2.0.0",
-  "url": "https://aka.doubaocdn.com/s/rMTu6J1wUW",
-  "sha256": "c5a4f95a9e8b48b0305c7aefc3d799dc5f38b38a82076211b19c54a272b5fc87",
-  "note": "米游社扫码登录，直接读祈愿记录"
+  "version": "2.0.1",
+  "url": "https://aka.doubaocdn.com/s/lnC0i3v6ZH",
+  "sha256": "7e5378f68d5a117273a108a7a04e86bc0eccd0d5de3788db3e1ef24843b03d71",
+  "apkUrl": "https://aka.doubaocdn.com/s/hkoNU1LSQT",
+  "apkSha256": "fa1d08ea8ede657c8dabe776c619ec14907e12f91f51a98ccf6d875154844817",
+  "note": "应用内下载并安装新版本；祈愿请求参数对齐客户端"
 }
