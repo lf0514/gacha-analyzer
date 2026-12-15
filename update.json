@@ -1,8 +1,12 @@
 {
-  "version": "2.0.5",
+  "version": "2.0.6",
   "url": "https://aka.doubaocdn.com/s/KhZoVshWxH",
   "sha256": "3e1a01052e4f1e0c3304fd88e0982f17a3f1a53d35c84a70289d263feaec5935",
-  "apkUrl": "https://aka.doubaocdn.com/s/WzvhNgXmUO",
-  "apkSha256": "f87eacf85bfa21832460e0277003b279e5fbc6b9a95d45681c26f7516f7e6b37",
-  "note": "修正翻页：只用 end_id，page 固定为 1"
+  "apkUrl": "https://aka.doubaocdn.com/s/BoJZCkgjnr",
+  "apkUrls": [
+    "https://aka.doubaocdn.com/s/BoJZCkgjnr",
+    "https://aka.doubaocdn.com/s/o1ZcHu35qD"
+  ],
+  "apkSha256": "29bf56a484461a89a9d7e881aa779d0c06691dac8edf53f6efcdcf9c05d397c4",
+  "note": "自建清单源，检查更新发布即生效"
 }
