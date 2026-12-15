@@ -1,12 +1,12 @@
 {
-  "version": "2.0.6",
-  "url": "https://aka.doubaocdn.com/s/KhZoVshWxH",
-  "sha256": "3e1a01052e4f1e0c3304fd88e0982f17a3f1a53d35c84a70289d263feaec5935",
-  "apkUrl": "https://aka.doubaocdn.com/s/BoJZCkgjnr",
+  "version": "2.0.7",
+  "url": "https://aka.doubaocdn.com/s/sEC1Sr5GFU",
+  "sha256": "28417387b2734e6eb05b04f258fdf6ed0197254d7a9383de3b2750cdea1ddd18",
+  "apkUrl": "https://aka.doubaocdn.com/s/ekU9OXXaAP",
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/BoJZCkgjnr",
-    "https://aka.doubaocdn.com/s/o1ZcHu35qD"
+    "https://aka.doubaocdn.com/s/ekU9OXXaAP",
+    "https://aka.doubaocdn.com/s/BoJZCkgjnr"
   ],
-  "apkSha256": "29bf56a484461a89a9d7e881aa779d0c06691dac8edf53f6efcdcf9c05d397c4",
-  "note": "自建清单源，检查更新发布即生效"
+  "apkSha256": "6608ef03a09fe0ffaaf2d472c9adbb7d6f4b11a031dc39d5738e7f4d46dfb469",
+  "note": "断点续读 + 限流软化 + 集录池修正"
 }
