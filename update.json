@@ -1,8 +1,8 @@
 {
-  "version": "2.0.3",
-  "url": "https://aka.doubaocdn.com/s/Qrm7KLEviE",
-  "sha256": "9523290aa4d101ae5e72d7b04430530a90eaf3369984dfcb9cbb2ef5214fd1ea",
-  "apkUrl": "https://aka.doubaocdn.com/s/jAyLUpa9h1",
-  "apkSha256": "6e968121af36e3f105b2af84dd2455a5280da9ac2fbc7f107c1dcb186c74e0be",
-  "note": "更新源换成国内可达镜像，接口非JSON兼容，错误带原文"
+  "version": "2.0.4",
+  "url": "https://aka.doubaocdn.com/s/lPaaaSiuhx",
+  "sha256": "f37f2e66c0034867badab7ec5068c4f11e557a17fc5b61039d70046c36870914",
+  "apkUrl": "https://aka.doubaocdn.com/s/BnAcQJKWD3",
+  "apkSha256": "041bd6e56ad4f17312ba0d3db39ea1e6262b7a73100a009bd9655a1c1657ab30",
+  "note": "-110 是请求过密，加退避重试与请求限速"
 }
