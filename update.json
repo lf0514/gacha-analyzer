@@ -1,8 +1,8 @@
 {
-  "version": "2.0.4",
-  "url": "https://aka.doubaocdn.com/s/lPaaaSiuhx",
-  "sha256": "f37f2e66c0034867badab7ec5068c4f11e557a17fc5b61039d70046c36870914",
-  "apkUrl": "https://aka.doubaocdn.com/s/BnAcQJKWD3",
-  "apkSha256": "041bd6e56ad4f17312ba0d3db39ea1e6262b7a73100a009bd9655a1c1657ab30",
-  "note": "-110 是请求过密，加退避重试与请求限速"
+  "version": "2.0.5",
+  "url": "https://aka.doubaocdn.com/s/KhZoVshWxH",
+  "sha256": "3e1a01052e4f1e0c3304fd88e0982f17a3f1a53d35c84a70289d263feaec5935",
+  "apkUrl": "https://aka.doubaocdn.com/s/WzvhNgXmUO",
+  "apkSha256": "f87eacf85bfa21832460e0277003b279e5fbc6b9a95d45681c26f7516f7e6b37",
+  "note": "修正翻页：只用 end_id，page 固定为 1"
 }
