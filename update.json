@@ -1,8 +1,8 @@
 {
-  "version": "2.0.1",
-  "url": "https://aka.doubaocdn.com/s/lnC0i3v6ZH",
-  "sha256": "7e5378f68d5a117273a108a7a04e86bc0eccd0d5de3788db3e1ef24843b03d71",
-  "apkUrl": "https://aka.doubaocdn.com/s/hkoNU1LSQT",
-  "apkSha256": "fa1d08ea8ede657c8dabe776c619ec14907e12f91f51a98ccf6d875154844817",
-  "note": "应用内下载并安装新版本；祈愿请求参数对齐客户端"
+  "version": "2.0.2",
+  "url": "https://aka.doubaocdn.com/s/tQxNn3oYVg",
+  "sha256": "5fb2bdf3c0b94b24324d13131206dbcd9e1f370be7f6532efa3a58d2d8b7a181",
+  "apkUrl": "https://aka.doubaocdn.com/s/RoY96aqafG",
+  "apkSha256": "be2333f01e52a0c82eacac25666a9075ec2c5f0496e64ff2d7d895bc3c6fafe7",
+  "note": "换凭证区域对齐、备用接口、诊断信息"
 }
